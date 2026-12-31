@@ -1,0 +1,13 @@
+{
+  "name": "Nightline City",
+  "short_name": "Nightline",
+  "description": "Open-world GTA-style driving sandbox in 3D WebGL and extruded 2.5D.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b17",
+  "theme_color": "#070b17",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

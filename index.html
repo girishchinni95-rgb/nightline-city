@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Nightline City" />
+  <meta name="theme-color" content="#070b17" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <title>Nightline City — Open-World Hub</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #1e2a5a 0%, #070b17 55%, #04060d 100%);
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+    }
+    .hub { width: 100%; max-width: 680px; }
+    .badge {
+      display: inline-block; padding: 0.2rem 0.7rem; border-radius: 999px;
+      font-size: 12px; font-weight: 600;
+      background: rgba(99, 102, 241, 0.2); border: 1px solid rgba(99, 102, 241, 0.45);
+      color: #a5b4fc; margin-bottom: 0.75rem;
+    }
+    h1 { margin: 0 0 0.4rem; font-size: clamp(1.9rem, 5vw, 2.6rem); letter-spacing: -0.03em; }
+    .sub { margin: 0 0 1.5rem; color: #94a3b8; font-size: 15px; line-height: 1.5; }
+    .grid { display: grid; gap: 0.9rem; grid-template-columns: 1fr; }
+    @media (min-width: 560px) { .grid { grid-template-columns: 1fr 1fr; } }
+    a.card {
+      text-decoration: none; color: inherit;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 18px; padding: 1.25rem;
+      display: flex; flex-direction: column; gap: 0.5rem;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    a.card:hover, a.card:active { transform: translateY(-2px); border-color: #6366f1; }
+    .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #38bdf8; }
+    .card h2 { margin: 0; font-size: 1.2rem; }
+    .card p { margin: 0; font-size: 13px; color: #94a3b8; line-height: 1.45; }
+    .cta { margin-top: auto; padding-top: 0.65rem; font-size: 13px; font-weight: 600; color: #818cf8; }
+    .full { grid-column: 1 / -1; }
+    .note { margin-top: 1.25rem; font-size: 12px; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="hub">
+    <div class="badge">Playable on Desktop &amp; iPhone</div>
+    <h1>Nightline City</h1>
+    <p class="sub">Choose your open-world driving experience — pure WebGL 3D chase camera, extruded 2.5D GTA-style city sandbox, or the production Unity/Unreal architecture blueprint.</p>
+
+    <div class="grid">
+      <a class="card" href="./city-3d.html">
+        <span class="tag">Pure WebGL · 3D</span>
+        <h2>Nightline 3D</h2>
+        <p>True third-person 3D chase camera behind an Apex GT sports car. Lit skyscraper windows, fog, traffic, police cruisers with flashing lightbars, and delivery beams.</p>
+        <span class="cta">Launch 3D City →</span>
+      </a>
+
+      <a class="card" href="./city-2d.html">
+        <span class="tag">Extruded 2.5D Sandbox</span>
+        <h2>Nightline City</h2>
+        <p>Seamless on-foot ↔ hijacking across 6 vehicle classes, 5-star police pursuits, gunfire, skid marks, rain reflections, and timed getaway contracts.</p>
+        <span class="cta">Launch 2.5D Sandbox →</span>
+      </a>
+
+      <a class="card full" href="https://github.com/girishchinni95-rgb/nightline-city/blob/main/UNITY_UNREAL_BLUEPRINT.md">
+        <span class="tag">Architecture Doc</span>
+        <h2>Unity 6 / Unreal Engine 5 Blueprint</h2>
+        <p>Production design covering World Partition / cell streaming, raycast vehicle drift physics, traffic/police AI, wanted systems, Wwise audio, and iOS 60 FPS optimization.</p>
+        <span class="cta">Read Blueprint on GitHub →</span>
+      </a>
+    </div>
+
+    <p class="note">iPhone tip: tap <strong>Share → Add to Home Screen</strong> in Safari to play full-screen.</p>
+  </main>
+</body>
+</html>
